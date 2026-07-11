@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin | Arcadia Bay Store</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="container cabecalho-conteudo">
+      <a class="logo" href="index.html">Arcadia Bay Store</a>
+      <nav class="menu">
+        <a href="index.html">Voltar ao site</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <p id="mensagem-admin"></p>
+
+    <section id="login-area" class="login-box">
+      <form class="formulario" id="form-login">
+        <h1 class="titulo-secao">Login administrativo</h1>
+        <div class="campo">
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" required>
+        </div>
+        <div class="campo">
+          <label for="senha">Senha</label>
+          <input id="senha" name="senha" type="password" required>
+        </div>
+        <div class="acoes-formulario">
+          <button class="botao" type="submit">Entrar</button>
+          <button class="botao secundario" id="cadastrar-usuario" type="button">Criar conta</button>
+        </div>
+        <p style="margin-top: 12px;">Todo usuário cadastrado pode acessar o CRUD deste projeto acadêmico.</p>
+      </form>
+    </section>
+
+    <section id="painel-area" class="secao escondido">
+      <div class="painel-topo">
+        <div>
+          <h1 class="titulo-pagina">Painel administrativo</h1>
+          <p>Cadastro e gerenciamento de produtos.</p>
+        </div>
+        <button class="botao excluir" id="sair">Sair</button>
+      </div>
+
+      <div class="admin-grid">
+        <form class="formulario" id="form-produto">
+          <h2 class="titulo-secao" id="titulo-formulario">Cadastrar produto</h2>
+          <div class="campo">
+            <label for="nome-produto">Nome</label>
+            <input id="nome-produto" name="nome" required>
+          </div>
+          <div class="campo">
+            <label for="categoria">Categoria</label>
+            <input id="categoria" name="categoria" required>
+          </div>
+          <div class="campo">
+            <label for="preco">Preço</label>
+            <input id="preco" name="preco" type="number" min="0" step="0.01" required>
+          </div>
+          <div class="campo">
+            <label for="descricao">Descrição</label>
+            <textarea id="descricao" name="descricao" required></textarea>
+          </div>
+          <div class="campo">
+            <label for="imagem">Caminho da imagem</label>
+            <input id="imagem" name="imagem" placeholder="images/camera.svg">
+          </div>
+          <div class="acoes-formulario">
+            <button class="botao" type="submit">Salvar</button>
+            <button class="botao secundario" id="cancelar-edicao" type="button">Cancelar edição</button>
+          </div>
+        </form>
+
+        <div>
+          <div class="barra-pesquisa">
+            <input id="busca-admin" type="search" placeholder="Pesquisar produto">
+          </div>
+          <div class="tabela-box">
+            <table>
+              <thead>
+                <tr>
+                  <th>Nome</th>
+                  <th>Categoria</th>
+                  <th>Preço</th>
+                  <th colspan="2">Ações</th>
+                </tr>
+              </thead>
+              <tbody id="tabela-produtos"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/model/ProdutoModel.js"></script>
+  <script src="js/model/UsuarioModel.js"></script>
+  <script src="js/view/AdminView.js"></script>
+  <script src="js/controller/AdminController.js"></script>
+</body>
+</html>

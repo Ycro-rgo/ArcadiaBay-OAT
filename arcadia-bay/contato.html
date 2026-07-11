@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato | Arcadia Bay Store</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="container cabecalho-conteudo">
+      <a class="logo" href="index.html">Arcadia Bay Store</a>
+      <button class="botao-menu" id="botao-menu" aria-label="Abrir menu">☰</button>
+      <nav class="menu" id="menu">
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="produtos.html">Produtos</a>
+        <a class="ativo" href="contato.html">Contato</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="pagina-topo">
+      <div class="container">
+        <h1 class="titulo-pagina">Contato</h1>
+        <p>Envie uma dúvida ou sugestão para a loja.</p>
+      </div>
+    </section>
+
+    <section class="secao">
+      <div class="container contato-grid">
+        <div>
+          <h2 class="titulo-secao">Fale conosco</h2>
+          <p>Este formulário salva as mensagens na tabela <strong>mensagens</strong> do Supabase.</p>
+          <br>
+          <p><strong>E-mail:</strong> contato@arcadiabay.com</p>
+          <p><strong>Local:</strong> Arcadia Bay, Oregon</p>
+        </div>
+
+        <form class="formulario" id="form-contato">
+          <div class="campo">
+            <label for="nome">Nome</label>
+            <input id="nome" name="nome" required>
+          </div>
+          <div class="campo">
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" required>
+          </div>
+          <div class="campo">
+            <label for="assunto">Assunto</label>
+            <input id="assunto" name="assunto" required>
+          </div>
+          <div class="campo">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" required></textarea>
+          </div>
+          <button class="botao" type="submit">Enviar</button>
+          <p id="aviso"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape"><div class="container"><p>Projeto acadêmico não oficial • <span id="ano"></span></p></div></footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/model/MensagemModel.js"></script>
+  <script src="js/view/ContatoView.js"></script>
+  <script src="js/controller/ContatoController.js"></script>
+  <script src="js/controller/SiteController.js"></script>
+</body>
+</html>

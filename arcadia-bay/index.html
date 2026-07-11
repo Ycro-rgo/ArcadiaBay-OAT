@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arcadia Bay Store</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="container cabecalho-conteudo">
+      <a class="logo" href="index.html">Arcadia Bay Store</a>
+      <button class="botao-menu" id="botao-menu" aria-label="Abrir menu">☰</button>
+      <nav class="menu" id="menu">
+        <a class="ativo" href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="contato.html">Contato</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-conteudo">
+        <h1>Every choice has a consequence.</h1>
+        <p>Uma loja fictícia inspirada no clima de Life Is Strange, com produtos relacionados a fotografia, música e lembranças.</p>
+        <a class="botao" href="produtos.html">Ver produtos</a>
+      </div>
+    </section>
+
+    <section class="secao secao-clara">
+      <div class="container">
+        <h2 class="titulo-secao">Sobre o projeto</h2>
+        <p class="subtitulo">Projeto acadêmico desenvolvido com HTML, CSS, JavaScript, padrão MVC e Supabase.</p>
+
+        <div class="grade-3">
+          <article class="cartao">
+            <div class="icone">📷</div>
+            <h3>Fotografia</h3>
+            <p>Produtos inspirados em fotos instantâneas e momentos importantes.</p>
+          </article>
+          <article class="cartao">
+            <div class="icone">🎵</div>
+            <h3>Música</h3>
+            <p>Itens que lembram as trilhas sonoras e o estilo alternativo do jogo.</p>
+          </article>
+          <article class="cartao">
+            <div class="icone">🦋</div>
+            <h3>Escolhas</h3>
+            <p>Identidade visual baseada em memória, amizade e efeito borboleta.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>Projeto acadêmico não oficial • <span id="ano"></span></p>
+    </div>
+  </footer>
+
+  <script src="js/controller/SiteController.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produtos | Arcadia Bay Store</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="container cabecalho-conteudo">
+      <a class="logo" href="index.html">Arcadia Bay Store</a>
+      <button class="botao-menu" id="botao-menu" aria-label="Abrir menu">☰</button>
+      <nav class="menu" id="menu">
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a class="ativo" href="produtos.html">Produtos</a>
+        <a href="contato.html">Contato</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="pagina-topo">
+      <div class="container">
+        <h1 class="titulo-pagina">Produtos</h1>
+        <p>Pesquise os itens disponíveis no catálogo.</p>
+      </div>
+    </section>
+
+    <section class="secao">
+      <div class="container">
+        <div class="barra-pesquisa">
+          <input id="pesquisa" type="search" placeholder="Pesquisar por nome ou categoria">
+        </div>
+        <div class="produtos-grid" id="lista-produtos">
+          <p>Carregando produtos...</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape"><div class="container"><p>Projeto acadêmico não oficial • <span id="ano"></span></p></div></footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/model/ProdutoModel.js"></script>
+  <script src="js/view/ProdutoView.js"></script>
+  <script src="js/controller/ProdutoController.js"></script>
+  <script src="js/controller/SiteController.js"></script>
+</body>
+</html>

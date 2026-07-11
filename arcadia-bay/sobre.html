@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sobre | Arcadia Bay Store</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="container cabecalho-conteudo">
+      <a class="logo" href="index.html">Arcadia Bay Store</a>
+      <button class="botao-menu" id="botao-menu" aria-label="Abrir menu">☰</button>
+      <nav class="menu" id="menu">
+        <a href="index.html">Início</a>
+        <a class="ativo" href="sobre.html">Sobre</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="contato.html">Contato</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="pagina-topo">
+      <div class="container">
+        <h1 class="titulo-pagina">Sobre</h1>
+        <p>Conheça a ideia do projeto e sua organização.</p>
+      </div>
+    </section>
+
+    <section class="secao">
+      <div class="container sobre-grid">
+        <div>
+          <h2 class="titulo-secao">Arcadia Bay Store</h2>
+          <p>A Arcadia Bay Store é uma loja fictícia criada para um trabalho acadêmico. O tema foi escolhido por causa da fotografia, da música e da história baseada em escolhas.</p>
+          <br>
+          <p>O site possui catálogo, pesquisa, contato, login e uma área administrativa com cadastro, edição e exclusão de produtos.</p>
+          <br>
+          <h3>Tecnologias</h3>
+          <p>HTML5, CSS3, JavaScript, Supabase, GitHub e Netlify.</p>
+        </div>
+        <div class="foto-polaroid">
+          <img src="images/butterfly.svg" alt="Borboleta azul">
+        </div>
+      </div>
+    </section>
+
+    <section class="secao secao-clara">
+      <div class="container">
+        <h2 class="titulo-secao">Padrão MVC</h2>
+        <div class="grade-3">
+          <article class="cartao">
+            <h3>Model</h3>
+            <p>Faz a comunicação com o Supabase e manipula os dados.</p>
+          </article>
+          <article class="cartao">
+            <h3>View</h3>
+            <p>Mostra produtos, formulários, tabelas e mensagens na tela.</p>
+          </article>
+          <article class="cartao">
+            <h3>Controller</h3>
+            <p>Recebe os eventos do usuário e conecta Model e View.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape"><div class="container"><p>Projeto acadêmico não oficial • <span id="ano"></span></p></div></footer>
+
+  <script src="js/controller/SiteController.js"></script>
+</body>
+</html>
